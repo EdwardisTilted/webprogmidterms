@@ -15,7 +15,7 @@ export default function Projects() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <h2 className="text-2xl font-bold">Projects Showcase</h2>
                 <div className="flex gap-2">
-                    {["All", "WebProg", "USERDES"].map((cat) => (
+                    {["All", "WebProg", "USERDES", "Outsystems", "Java"].map((cat) => (
                         <button
                             key={cat}
                             onClick={() => setSelectedCategory(cat)}
@@ -60,7 +60,7 @@ export default function Projects() {
                             onClick={() => setActiveProject(project)}
                             className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline self-start cursor-pointer"
                         >
-                            View Details →
+                            View Details
                         </button>
                     </div>
                 ))}
@@ -90,7 +90,7 @@ export default function Projects() {
                                 rel="noreferrer"
                                 className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline"
                             >
-                                GitHub Repo ↗
+                                Go To Project
                             </a>
                             <button
                                 onClick={() => setActiveProject(null)}

@@ -9,7 +9,7 @@ export default function Hero() {
                 style={{ backgroundImage: "url('https://media1.tenor.com/m/XDcp1VMRlSsAAAAd/sonic-evil-sonic-gif.gif')" }}
             />
 
-            {/* Bottom Fade Overlay */}
+            {/* Bottom Fade */}
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-slate-50/0 to-slate-50 dark:via-slate-950/60 dark:to-slate-950 pointer-events-none" />
 
             {/* Content */}
@@ -18,7 +18,7 @@ export default function Hero() {
                     {profile.role}
                 </p>
                 <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-200">
-                    Hi, I’m {profile.name}.
+                    Hi, I’m {profile.name}! :)
                 </h1>
                 <p className="max-w-2xl text-slate-200 dark:text-slate-400 text-base sm:text-lg leading-relaxed">
                     {profile.tagline}

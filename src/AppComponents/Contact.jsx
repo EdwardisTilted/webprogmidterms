@@ -68,7 +68,7 @@ export default function Contact() {
                         </div>
                         <div className="min-w-0">
                             <p className="font-semibold group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
-                                {item.name} ↗
+                                {item.name}
                             </p>
                             <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 truncate">
                                 {item.handle}
